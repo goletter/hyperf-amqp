@@ -71,7 +71,7 @@ final class AccountQueueRegistry extends AbstractQueueRegistry
 `config/autoload/dependencies.php`：
 
 ```php
-Goletter\Amqp\Contract\QueueRegistryInterface::class => App\Amqp\Queue\AccountQueueRegistry::class,
+Goletter\Amqp\Contract\QueueRegistryInterface::class => App\Amqp\Queue\QueueRegistry::class,
 ```
 
 运维命令（`amqp:info` / `purge` / `dlq-*` 等）通过该注册表解析业务名。
